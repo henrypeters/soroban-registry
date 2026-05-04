@@ -1,0 +1,15 @@
+{
+  "name": "soroban-registry",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["indexer", "frontend"],
+  "scripts": {
+    "dev": "yarn workspace registry-indexer dev",
+    "build": "yarn workspace registry-indexer build && yarn workspace registry-frontend build",
+    "test": "yarn workspace registry-indexer test"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "prettier": "^3.2.5"
+  }
+}
